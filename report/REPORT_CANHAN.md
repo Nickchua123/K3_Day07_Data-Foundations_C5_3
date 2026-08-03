@@ -1,6 +1,6 @@
 # Báo Cáo Cá Nhân — Lab 7: Embedding & Vector Store
 
-**Họ tên:** Nguyễn Huy Nghĩa  
+**Họ tên:** Nguyễn Huy Nghĩa - 2A202601943
 **Nhóm:** C05_03 
 **Ngày:** 03/08/2026  
 
