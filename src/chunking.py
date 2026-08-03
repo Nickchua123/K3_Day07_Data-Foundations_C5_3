@@ -170,3 +170,34 @@ class ChunkingStrategyComparator:
             "recursive": _stats(recursive_chunks),
         }
 
+class HeadingChunker:
+    """
+    Custom strategy: Split markdown text by headers (e.g., '# ', '## ').
+    Useful for policy documents where each section represents a distinct topic.
+    """
+    def __init__(self, max_chunk_size: int = 1000) -> None:
+        self.max_chunk_size = max_chunk_size
+
+    def chunk(self, text: str) -> list[str]:
+        if not text or not text.strip():
+            return []
+        
+        # Regex to split by markdown headers
+        # Use lookahead to keep the header in the chunk
+        pieces = re.split(r'(?=\n#{1,6}\s+)', text)
+        
+        chunks = []
+        for piece in pieces:
+            piece = piece.strip()
+            if not piece:
+                continue
+            # If a section is still too large, we could fallback to recursive chunker
+            # For simplicity, we just keep it or split by size if absolutely necessary
+            if len(piece) > self.max_chunk_size:
+                fallback_chunks = RecursiveChunker(chunk_size=self.max_chunk_size).chunk(piece)
+                chunks.extend(fallback_chunks)
+            else:
+                chunks.append(piece)
+        return chunks
+
+

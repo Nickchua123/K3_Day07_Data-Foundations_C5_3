@@ -1,3 +1,6 @@
-doc_id,file_path,title,source_url,retrieved_at,document_version,license_or_permission
-k3-course-registration,data/k3_university/course-registration.md,Đăng ký học phần,https://example.edu/hoc-vu/dang-ky-hoc-phan,2026-08-02,2026.1,example-template-replace-me
-k3-library-services,data/k3_university/library-services.md,Dịch vụ thư viện,https://example.edu/thu-vien/dich-vu,2026-08-02,2026.1,example-template-replace-me
+doc_id,title,url
+k3-course-registration,Đăng ký học phần,https://tlu.edu.vn/hoc-vu/dang-ky-hoc-phan
+k3-library-services,Dịch vụ thư viện,https://tlu.edu.vn/thu-vien/dich-vu
+k3-scholarship-policy,Chính sách học bổng,https://tlu.edu.vn/hoc-vu/hoc-bong
+k3-dormitory-rules,Nội quy ký túc xá,https://tlu.edu.vn/dich-vu/ky-tuc-xa
+k3-tuition-fees,Quy định về học phí,https://tlu.edu.vn/hoc-vu/hoc-phi
